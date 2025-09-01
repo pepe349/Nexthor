@@ -1,0 +1,136 @@
+/* Fondo y logo */
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center; /* Centra horizontalmente la imagen */
+  background: linear-gradient(270deg, #0000ff, #00aeff, #0000ff);
+  background-size: 600% 600%;
+  animation: moverFondo 10s ease infinite;
+}
+
+@keyframes moverFondo {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.img {
+  width: 50%;
+  max-width: 250px;
+  height: auto;
+  margin-top: 20px;
+}
+
+/* Tarjetas de juegos */
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: linear-gradient(180deg,#0e1624 0%,#0b111b 100%);
+  border:1px solid #18243a;
+  cursor: pointer;
+  width: 220px;
+  transition: transform .2s, box-shadow .2s;
+  margin: 20px auto;
+}
+.card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 12px 30px rgba(0,0,0,.5);
+}
+.card__thumb {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: #0e1a2b;
+}
+.card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .35s ease;
+}
+.card:hover .card__thumb img {
+  transform: scale(1.06);
+}
+.card__body {
+  padding: 12px;
+}
+.card__main-title {
+  margin: 0;
+  font-size: 18px;
+  color: #4fffca;
+  font-weight: bold;
+}
+.card__title {
+  margin: 2px 0 6px;
+  font-size: 14px;
+  color: #cfe2ff;
+}
+.card__tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.tag {
+  font-size: 12px;
+  color: #9fb2d2;
+  border:1px solid #203354;
+  background:#111a2a;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+.card__play {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: #23324d;
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Modal */
+.modal {
+  display: none; /* oculto por defecto */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-content {
+  position: relative;
+  width: 90%;
+  height: 90%;
+  background: #111a2a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4f4f;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  z-index: 10;
+}
+.modal-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}

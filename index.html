@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexthor Games</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Logo centrado -->
+  <img src="c:\Users\users2025\Desktop\descarga.png" alt="Nexthor" class="img">
+
+  <!-- Tarjeta 1 -->
+  <article class="card" data-game="games/runner.html">
+    <div class="card__thumb">
+      <img src="thumbs/runner.jpg" alt="Neon Runner">
+    </div>
+    <div class="card__body">
+      <h2 class="card__main-title">Neon Runner</h2>
+      <h3 class="card__title">Neon Runner</h3>
+      <div class="card__tags">
+        <span class="tag">#arcade</span>
+        <span class="tag">#reflejos</span>
+      </div>
+    </div>
+    <button class="card__play">Jugar</button>
+  </article>
+
+  <!-- Tarjeta 2 -->
+  <article class="card" data-game="games/puzzle.html">
+    <div class="card__thumb">
+      <img src="thumbs/puzzle.jpg" alt="Puzzle Master">
+    </div>
+    <div class="card__body">
+      <h2 class="card__main-title">Puzzle Master</h2>
+      <h3 class="card__title">Puzzle Master</h3>
+      <div class="card__tags">
+        <span class="tag">#puzzle</span>
+        <span class="tag">#estrategia</span>
+      </div>
+    </div>
+    <button class="card__play">Jugar</button>
+  </article>
+
+  <article class="card" data-game="games/puzzle.html">
+    <div class="card__thumb">
+      <img src="thumbs/puzzle.jpg" alt="Puzzle Master">
+    </div>
+    <div class="card__body">
+      <h2 class="card__main-title">Puzzle Master</h2>
+      <h3 class="card__title">Puzzle Master</h3>
+      <div class="card__tags">
+        <span class="tag">#puzzle</span>
+        <span class="tag">#estrategia</span>
+      </div>
+    </div>
+    <button class="card__play">Jugar</button>
+  </article>
+
+  <!-- Modal para juegos -->
+  <div class="modal" id="gameModal">
+    <div class="modal-content">
+      <button class="modal-close">✖</button>
+      <iframe src="" frameborder="0" class="modal-iframe"></iframe>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="app.js"></script>
+</body>
+</html>
